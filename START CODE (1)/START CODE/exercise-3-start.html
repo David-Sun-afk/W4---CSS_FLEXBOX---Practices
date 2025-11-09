@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise-3-start.html</title>
+    <Style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 0;
+            gap: 1rem;
+        }
+        .header {
+            align-content: center;
+            flex-basis: 50px;
+            background-color: #1e90ff;
+            border-radius: 0.5rem;
+            padding: 1rem;
+        }
+        .center {
+            display: flex;
+            gap: 1rem;
+            .main {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 1rem;
+                padding: 1rem;
+                background-color: #3cb371;
+                flex-grow: 1;
+                border-radius: 0.5rem;
+                .item {
+                    width: 100px;
+                    height: 100px;
+                    padding: 0.5rem;
+                    align-self: center;
+                    background-color: #2f8d59;
+                    border-radius: 0.5rem;
+                }
+            }
+            .sidebar {
+                background-color: #ff6347;
+                padding: 1rem;
+                border-radius: 0.5rem;
+            }
+        }
+        .footer {
+            align-content: center;
+            flex-basis: 50px;
+            background-color: #4169e1;
+            border-radius: 0.5rem;
+            padding:1rem;
+        }
+    </Style>
+</head>
+<body>
+    <header class="header">Header</header>
+    <div class="center">
+        <div class="main">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+            <div class="item">7</div>
+            <div class="item">8</div>
+            <div class="item">9</div>
+            <div class="item">10</div>
+            <div class="item">11</div>
+        </div>
+        <div class="sidebar">SideBar</div>
+    </div>
+    <footer class="footer">Footer</footer>
+</body>
+</html>
